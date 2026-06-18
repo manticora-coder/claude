@@ -1,0 +1,50 @@
+:root {
+  /* ─── Colors ─────────────────────────────────────────────── */
+  --fp-black:       #0A0A0A;
+  --fp-white:       #FFFFFF;
+  --fp-red:         #C8191A;
+  --fp-cream:       #F0EDE8;
+  --fp-burgundy:    #5C1A1A;
+  --fp-gray:        #6B6B6B;
+  --fp-light-gray:  #D9D9D9;
+  --fp-bg-dark:     #1A1A1A;
+
+  /* ─── Typography ─────────────────────────────────────────── */
+  --fp-font-serif:  Georgia, "Times New Roman", serif;
+  --fp-font-sans:   Calibri, "Trebuchet MS", Arial, sans-serif;
+
+  /* ─── Font sizes ─────────────────────────────────────────── */
+  --fp-size-display:    64px;
+  --fp-size-h1:         36px;
+  --fp-size-h2:         24px;
+  --fp-size-subheading: 18px;
+  --fp-size-body:       14px;
+  --fp-size-caption:    10px;
+  --fp-size-data:       12px;
+
+  /* ─── Letter spacing ─────────────────────────────────────── */
+  --fp-tracking-display:    0.08em;
+  --fp-tracking-h1:         0.04em;
+  --fp-tracking-subheading: 0.02em;
+
+  /* ─── Spacing ────────────────────────────────────────────── */
+  --fp-space-xs:   4px;
+  --fp-space-sm:   8px;
+  --fp-space-md:   16px;
+  --fp-space-lg:   24px;
+  --fp-space-xl:   48px;
+  --fp-space-2xl:  96px;
+
+  /* ─── Borders ────────────────────────────────────────────── */
+  --fp-border-thin:   1px solid #D9D9D9;
+  --fp-border-medium: 2px solid #0A0A0A;
+  --fp-border-accent: 4px solid #C8191A;
+
+  /* ─── Shadows ────────────────────────────────────────────── */
+  --fp-shadow-sm: 0 2px 6px rgba(0,0,0,0.12);
+  --fp-shadow-md: 0 4px 16px rgba(0,0,0,0.20);
+
+  /* ─── Motion ─────────────────────────────────────────────── */
+  --fp-motion-fast: 150ms ease-in-out;
+  --fp-motion-base: 300ms ease-in-out;
+}

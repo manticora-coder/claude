@@ -1,0 +1,9 @@
+{
+  "pkg": "fantastic-pavilion-ds",
+  "globalName": "FantasticPavilionDS",
+  "shape": "package",
+  "buildCmd": "npm run build",
+  "cssEntry": "./dist/fantastic-pavilion-ds.css",
+  "runtimeFontPrefixes": ["Georgia", "Calibri"],
+  "readmeHeader": ".design-sync/conventions.md"
+}
