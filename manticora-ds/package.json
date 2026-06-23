@@ -1,0 +1,37 @@
+{
+  "name": "manticora-ds",
+  "version": "1.0.0",
+  "description": "Mantícora Distribución Design System — Corporate brand components for international film market",
+  "type": "module",
+  "main": "dist/manticora-ds.cjs",
+  "module": "dist/manticora-ds.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/manticora-ds.js",
+      "require": "./dist/manticora-ds.cjs"
+    },
+    "./styles": "./dist/manticora-ds.css"
+  },
+  "files": ["dist"],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && vite build",
+    "storybook": "storybook dev -p 6007",
+    "build-storybook": "storybook build"
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12"
+  }
+}

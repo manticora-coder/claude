@@ -1,0 +1,45 @@
+:root {
+  /* ─── Colors ─────────────────────────────────────────────── */
+  --mm-red:         #E02826;   /* Bloody Red — Pantone 485 C */
+  --mm-black:       #2D2D2D;   /* Black as Night — Pantone Black C */
+  --mm-silver:      #A7A9AC;   /* Silver Bullet — Pantone 877 C */
+  --mm-white:       #FFFFFF;
+  --mm-dark-red:    #9E0E0D;   /* Hover / digital accent */
+  --mm-light-gray:  #F2F2F2;   /* Content backgrounds (digital only) */
+  --mm-border-gray: #D0D0D0;
+
+  /* ─── Typography ─────────────────────────────────────────── */
+  /* Knockout (H&FJ) — commercial license required.
+     Impact / Arial Black Condensed used as system fallback. */
+  --mm-font-display: Impact, "Arial Black", "Arial Narrow", Arial, sans-serif;
+  --mm-font-body:    Calibri, "Trebuchet MS", Arial, sans-serif;
+
+  /* ─── Font sizes ─────────────────────────────────────────── */
+  --mm-size-display:    64px;
+  --mm-size-h1:         36px;
+  --mm-size-subheading: 18px;
+  --mm-size-body:       14px;
+  --mm-size-caption:    10px;
+  --mm-size-data:       12px;
+
+  /* ─── Spacing ────────────────────────────────────────────── */
+  --mm-space-xs:   4px;
+  --mm-space-sm:   8px;
+  --mm-space-md:   16px;
+  --mm-space-lg:   24px;
+  --mm-space-xl:   48px;
+  --mm-space-2xl:  96px;
+
+  /* ─── Borders ────────────────────────────────────────────── */
+  --mm-border-thin:   1px solid #D0D0D0;
+  --mm-border-black:  2px solid #2D2D2D;
+  --mm-border-accent: 4px solid #E02826;
+
+  /* ─── Shadows ────────────────────────────────────────────── */
+  --mm-shadow-sm: 0 2px 6px rgba(0,0,0,0.12);
+  --mm-shadow-md: 0 4px 16px rgba(0,0,0,0.20);
+
+  /* ─── Motion ─────────────────────────────────────────────── */
+  --mm-motion-fast: 150ms ease-in-out;
+  --mm-motion-base: 300ms ease-in-out;
+}

@@ -1,0 +1,9 @@
+{
+  "pkg": "manticora-ds",
+  "globalName": "ManticoraDS",
+  "shape": "package",
+  "buildCmd": "npm run build",
+  "cssEntry": "./dist/manticora-ds.css",
+  "runtimeFontPrefixes": ["Knockout", "Impact", "Calibri"],
+  "readmeHeader": ".design-sync/conventions.md"
+}
