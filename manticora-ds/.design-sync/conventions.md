@@ -1,4 +1,4 @@
-# Mantícora Distribución Design System — Conventions
+# Mantícora Media Design System — Conventions
 
 ## Setup: No provider needed
 All CSS tokens are self-contained. No ThemeProvider required.
@@ -55,12 +55,12 @@ function CompanyDeck() {
   return (
     <>
       {/* Red cover */}
-      <SlideCover title="INTERNATIONAL FILM MARKET 2026" subtitle="Mantícora Distribución" year={2026} />
+      <SlideCover title="INTERNATIONAL FILM MARKET 2026" subtitle="Mantícora Media" year={2026} />
 
       {/* White content with left red accent bar */}
       <SlideContent title="WHO WE ARE" year={2026}>
         <Typography level="body">
-          Mantícora Distribución specializes in genre film production, distribution,
+          Mantícora Media specializes in genre film production, distribution,
           and international market operations across Cannes, Berlin, TIFF, AFM, and MIFC.
         </Typography>
       </SlideContent>

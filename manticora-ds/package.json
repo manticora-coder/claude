@@ -1,7 +1,7 @@
 {
   "name": "manticora-ds",
   "version": "1.0.0",
-  "description": "Mantícora Distribución Design System — Corporate brand components for international film market",
+  "description": "Mantícora Media Design System — Corporate brand components for international film market",
   "type": "module",
   "main": "dist/manticora-ds.cjs",
   "module": "dist/manticora-ds.js",

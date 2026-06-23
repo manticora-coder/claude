@@ -34,7 +34,7 @@ export function EmailHeader({ dark = true, useRed = false }: EmailHeaderProps) {
 
 export interface EmailHeroProps { src?: string; alt?: string; height?: number }
 
-export function EmailHero({ src, alt = 'Mantícora Distribución', height = 300 }: EmailHeroProps) {
+export function EmailHero({ src, alt = 'Mantícora Media', height = 300 }: EmailHeroProps) {
   return (
     <div style={{ width: '100%', height, backgroundColor: 'var(--mm-black)', overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
       {src
@@ -97,7 +97,7 @@ export function EmailFooter({ linkedInUrl = '#', xUrl = '#', instagramUrl = '#',
         ))}
       </div>
       <Typography level="caption" color="silver" style={{ textAlign: 'center' }}>
-        INEVITABLE FATVM · Mantícora Distribución · Ciudad de México
+        INEVITABLE FATVM · Mantícora Media · Ciudad de México
       </Typography>
       <a href={unsubscribeUrl} style={{ fontFamily: 'var(--mm-font-body)', fontSize: '10px', color: '#6B6B6B', textDecoration: 'underline' }}>
         Unsubscribe

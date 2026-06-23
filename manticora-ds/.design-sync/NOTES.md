@@ -1,4 +1,4 @@
-# Design Sync Notes — Mantícora Distribución DS
+# Design Sync Notes — Mantícora Media DS
 
 ## Source
 Built from scratch based on `MM_Design_System_v1.docx` (v1.0, April 2026), which itself derives from the Manual de Identidad Gráfica (CDMX, July 2019).

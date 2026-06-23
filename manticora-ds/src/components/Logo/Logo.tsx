@@ -33,7 +33,7 @@ function ManticoraSVG({ color, accentColor }: { color: string; accentColor: stri
 }
 
 export function Logo({ variant = 'color', width = 180, src }: LogoProps) {
-  if (src) return <img src={src} alt="Mantícora Distribución" style={{ width, display: 'block' }} />;
+  if (src) return <img src={src} alt="Mantícora Media" style={{ width, display: 'block' }} />;
 
   const isWhite = variant === 'white';
   const iconColor = isWhite ? '#FFFFFF' : '#2D2D2D';
@@ -67,7 +67,7 @@ export function Logo({ variant = 'color', width = 180, src }: LogoProps) {
           textTransform: 'uppercase',
           color: accentColor,
         }}>
-          Distribución
+          Media
         </span>
       </div>
     </div>
