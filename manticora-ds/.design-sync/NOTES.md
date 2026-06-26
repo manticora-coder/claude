@@ -37,3 +37,15 @@ Real assets in `IDENTIDAD → LOGOS MANTÍCORA → Logo.png / LOGO.ai`. Pass via
 ## Known render notes
 - All Slide components use the 16:9 padding-top trick for aspect ratio — preview containers must have `width` set
 - `SlideCover` red background may clip at very narrow preview widths
+- `EmailDivider` is a 4px red bar — renders blank without context; previewed with surrounding email content, cardMode:column
+- `SlideSectionBreak` and other full-width slides: cardMode:column required (wider than grid cells)
+
+## Converter notes (re-sync)
+- **ALWAYS use `--entry ./dist/manticora-ds.cjs`** (not `./dist/manticora-ds.js`). Vite 8 uses rolldown which generates a require-shim runtime `t` that esbuild maps to `__require`; in the browser this throws "Dynamic require of 'react' is not supported" and `window.ManticoraDS` never gets assigned. The CJS build doesn't have this runtime.
+- Playwright v1.56.0 matches chromium build 1194 at `/opt/pw-browsers/`; run validate with `PLAYWRIGHT_BROWSERS_PATH=/opt/pw-browsers DS_CHROMIUM_PATH=/opt/pw-browsers/chromium-1194/chrome-linux/chrome`
+- `tsc -p tsconfig.json` must run before the converter (not just `npm run build` — vite build may not output d.ts). Run explicitly if d.ts are missing from dist/.
+- "Trebuchet MS" added to runtimeFontPrefixes (it's Calibri's macOS/Linux system fallback, not a missing font)
+
+## Known render warns (triaged, non-blocking)
+- `[GRID_OVERFLOW] EmailDivider` — resolved via cfg.overrides cardMode:column
+- `[GRID_OVERFLOW] SlideSectionBreak` — resolved via cfg.overrides cardMode:column

@@ -4,6 +4,10 @@
   "shape": "package",
   "buildCmd": "npm run build",
   "cssEntry": "./dist/manticora-ds.css",
-  "runtimeFontPrefixes": ["Knockout", "Impact", "Calibri"],
-  "readmeHeader": ".design-sync/conventions.md"
+  "runtimeFontPrefixes": ["Knockout", "Impact", "Calibri", "Trebuchet MS"],
+  "readmeHeader": ".design-sync/conventions.md",
+  "overrides": {
+    "EmailDivider": { "cardMode": "column" },
+    "SlideSectionBreak": { "cardMode": "column" }
+  }
 }
